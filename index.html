@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>丽娜 · 个人展示</title>
+
+<style>
+body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;
+    background:#f6f6f6;
+    text-align:center;
+}
+
+/* 顶部 */
+header{
+    background:#FF6B81;
+    color:#fff;
+    padding:42px 20px;
+}
+header h1{margin:0;font-size:2.8em;}
+header p{margin-top:10px;font-size:1.2em;}
+
+.top-contact{
+    margin-top:24px;
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+}
+.top-contact a{
+    padding:14px 32px;
+    background:#fff;
+    color:#FF6B81;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:600;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+section{margin:55px 20px;}
+h2{color:#222;margin-bottom:26px;}
+
+/* 关于我 */
+.about p{
+    color:#555;
+    line-height:1.9em;
+    max-width:760px;
+    margin:14px auto;
+}
+
+/* 视频 */
+.video-row{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:18px;
+    max-width:1200px;
+    margin:0 auto;
+}
+.video-box{
+    position:relative;
+    aspect-ratio:3 / 4;
+    border-radius:18px;
+    overflow:hidden;
+    background:#000;
+}
+.video-box video{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* 播放按钮 */
+.play-btn{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(0,0,0,.25);
+    cursor:pointer;
+}
+.play-btn::before{
+    content:'▶';
+    font-size:64px;
+    color:#fff;
+    margin-left:6px;
+}
+
+/* 照片 */
+.photo-wrapper{
+    max-width:1360px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+.photo-row-7{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:18px;
+}
+.photo-row-6{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:18px;
+    width:calc(100% * 6 / 7);
+    margin:0 auto;
+}
+.photo-wrapper img{
+    width:100%;
+    aspect-ratio:3/4;
+    object-fit:cover;
+    border-radius:18px;
+    cursor:pointer;
+}
+
+/* 图片全屏 */
+#imgViewer{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.95);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+}
+#imgViewer img{
+    max-width:100%;
+    max-height:100%;
+}
+
+video, img{
+    -webkit-tap-highlight-color: transparent;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>丽娜</h1>
+    <p>欢迎来到我的个人展示</p>
+    <div class="top-contact">
+        <a href="https://t.me/+H-2RgyWnUBoxNTFl" target="_blank">Telegram 群</a>
+        <a href="https://t.me/lina1999q" target="_blank">私人 Telegram</a>
+    </div>
+</header>
+
+<section class="about">
+    <h2>关于我</h2>
+    <p>大家好，我是丽娜。我喜欢生活中美好的一切，兴趣广泛，爱好摄影、健身、旅行与美食分享。我的专长是健康生活指导与写真创作，热衷用镜头记录美丽瞬间，也喜欢和大家分享日常灵感。</p>
+    <p>我喜欢约会、享受相处的时光，但不愿让感情变得复杂。进入生活的界限对于我来说有些沉重，我更喜欢轻松愉快的相遇与约会，享受身体的亲密而不干涉彼此的私生活。</p>
+    <p>我的生活比较简单和自由，不喜欢过多的束缚和责任。对我来说，约会是享受每一刻的体验，而不是期待深层次的承诺。</p>
+    <p>我偏好成熟的男性，特别是40岁以上的男士。如果你在40岁以上，且心态成熟，懂得生活的美好，那么我非常欢迎你与我交流。如果你年龄在40岁以下，我可能不太感兴趣，请不要打扰。</p>
+</section>
+
+<section>
+<h2>视频展示</h2>
+<div class="video-row">
+    <div class="video-box">
+        <video src="./intro1.mp4" preload="metadata" playsinline webkit-playsinline></video>
+        <div class="play-btn"></div>
+    </div>
+    <div class="video-box">
+        <video src="./intro2.mp4" preload="metadata" playsinline webkit-playsinline></video>
+        <div class="play-btn"></div>
+    </div>
+    <div class="video-box">
+        <video src="./intro3.mp4" preload="metadata" playsinline webkit-playsinline></video>
+        <div class="play-btn"></div>
+    </div>
+    <div class="video-box">
+        <video src="./intro4.mp4" preload="metadata" playsinline webkit-playsinline></video>
+        <div class="play-btn"></div>
+    </div>
+    <div class="video-box">
+        <video src="./intro5.mp4" preload="metadata" playsinline webkit-playsinline></video>
+        <div class="play-btn"></div>
+    </div>
+</div>
+</section>
+
+<section>
+<h2>作品展示</h2>
+<div class="photo-wrapper">
+    <div class="photo-row-7">
+        <img src="./photo1.jpg"><img src="./photo2.jpg"><img src="./photo3.jpg">
+        <img src="./photo4.jpg"><img src="./photo5.jpg"><img src="./photo6.jpg"><img src="./photo7.jpg">
+    </div>
+    <div class="photo-row-7">
+        <img src="./photo8.jpg"><img src="./photo9.jpg"><img src="./photo10.jpg">
+        <img src="./photo11.jpg"><img src="./photo12.jpg"><img src="./photo13.jpg"><img src="./photo14.jpg">
+    </div>
+    <div class="photo-row-6">
+        <img src="./photo15.jpg"><img src="./photo16.jpg"><img src="./photo17.jpg">
+        <img src="./photo18.jpg"><img src="./photo19.jpg"><img src="./photo20.jpg">
+    </div>
+</div>
+</section>
+
+<div id="imgViewer">
+    <img id="imgViewerPic">
+</div>
+
+<script>
+// 视频播放 + 全屏
+document.querySelectorAll('.video-box').forEach(box=>{
+    const video = box.querySelector('video');
+    const btn = box.querySelector('.play-btn');
+
+    btn.addEventListener('click',()=>{
+        document.querySelectorAll('.video-box video').forEach(v=>{
+            if(v!==video) v.pause();
+        });
+        video.play();
+        btn.style.display='none';
+
+        if(video.requestFullscreen){
+            video.requestFullscreen();
+        }else if(video.webkitEnterFullscreen){
+            video.webkitEnterFullscreen();
+        }
+    });
+
+    video.addEventListener('pause',()=>btn.style.display='flex');
+    video.addEventListener('ended',()=>btn.style.display='flex');
+});
+
+// 图片全屏
+const viewer=document.getElementById('imgViewer');
+const viewerPic=document.getElementById('imgViewerPic');
+document.querySelectorAll('.photo-wrapper img').forEach(img=>{
+    img.addEventListener('click',()=>{
+        viewerPic.src=img.src;
+        viewer.style.display='flex';
+    });
+});
+viewer.addEventListener('click',()=>viewer.style.display='none');
+</script>
+
+</body>
+</html>
